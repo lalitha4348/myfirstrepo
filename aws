@@ -1,0 +1,1 @@
+ (VPC) is a logically isolated virtual network inside AWS where you launch and control resources—like EC2 instances and RDS databases—with your own IP ranges, subnets, routing, and firewalls. It operates at the AWS Region level across Availability Zones, and AWS gives you a default VPC in each Region to start.
