@@ -1,2 +1,2 @@
-course= devops
-cloud=aws
+course= devsecops
+cloud=aws, azure
