@@ -1,3 +1,2 @@
-course= devops
-cloud=aws
-trainer=lalitha
+course= devsecops
+cloud=aws, azure
